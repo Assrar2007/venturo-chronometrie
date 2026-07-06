@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Venturo Chronométrie</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- Swiper -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+
+
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-logo">
+        Venturo Chronométrie
+    </div>
+</div>
+
+<div id="scroll-progress"></div>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar" id="navbar">
+
+    <div class="logo">
+        Venturo Chronométrie
+    </div>
+
+    <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search luxury watches...">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+</div>
+
+    <div class="wishlist-counter">
+
+    <i class="fa-solid fa-heart"></i>
+
+    <span id="wishlistCount">0</span>
+
+</div>
+
+    
+
+
+    <ul class="nav-links">
+        <li><a href="#home" class="nav-link" >Home</a></li>
+        <li><a href="#products" class="nav-link" >Products</a></li>
+        <li><a href="#about" class="nav-link" >About</a></li>
+        <li><a href="#contact" class="nav-link" >Contact</a></li>
+
+    </ul>
+
+    <div class="nav-icons">
+
+    <button id="cartBtn" class="icon-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartCount">0</span>
+    </button>
+
+</div>
+
+    
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="slide active"
+        style="background-image:url('hero1.png');">
+
+        <div class="hero-text" data-aos="fade-up">
+
+            <h1>Timeless Elegance</h1>
+
+            <p>
+                Where mechanical precision meets enduring artistry.
+            </p>
+
+            <a href="#products" class="cta hero-btn ripple-btn ">
+                Explore
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="slide"
+        style="background-image:url('hero2.png');">
+
+        <div class="hero-text" data-aos="fade-up">
+
+            <h1>Crafted for the Connoisseur</h1>
+
+            <p>
+                Designed to be admired, engineered to be inherited.
+            </p>
+
+            <a href="#products" class="cta hero-btn ripple-btn ">
+                Discover
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="slide"
+        style="background-image:url('hero3.png');">
+
+        <div class="hero-text" data-aos="fade-up">
+
+            <h1>Luxury in Motion</h1>
+
+            <p>
+                Experience Swiss horology at its finest.
+            </p>
+
+            <a href="#products" class="cta hero-btn ripple-btn ">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="slide-indicator">
+
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+
+    </div>
+
+</section>
+
+<!-- ================= VIDEO ================= -->
+
+<section class="video-section">
+
+    <video autoplay muted loop playsinline>
+
+        <source src="showcase.mp4"
+            type="video/mp4">
+
+    </video>
+
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+
+<section id="products" class="products-section">
+
+    <h2 class="section-title" data-aos="fade-up">
+        Our Collections
+    </h2>
+
+    <div class="product-grid">
+
+            <!-- DAY DATE -->
+
+        <div class="product-card glass hover-card reveal"
+            data-product="daydate">
+
+            <button class="wishlist-btn" data-id="daydate">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <h3>Day-Date</h3>
+
+        </div>
+
+        <div class="product-details"
+            id="daydate">
+
+            <img src="hero1.png"
+                class="product-img">
+
+            <p>
+                The Day-Date has been associated with
+                worldwide leaders, visionaries and pioneers.
+                A timeless symbol of excellence.
+            </p>
+
+            <ul>
+
+                <li>Movement : Calibre 3255</li>
+
+                <li>Power Reserve : 70 Hours</li>
+
+                <li>Case : 40 mm</li>
+
+                <li>Water Resistance : 100 m</li>
+
+            </ul>
+
+            
+
+            <button class="add-cart-btn" data-id="daydate">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- SKY DWELLER -->
+
+        <div class="product-card glass hover-card reveal"
+            data-product="skydweller">
+
+            <button class="wishlist-btn" data-id="skydweller">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <h3>Sky-Dweller</h3>
+
+        </div>
+
+        <div class="product-details"
+            id="skydweller">
+
+            <img src="hero2.png"
+                class="product-img">
+
+            <p>
+
+                The Sky-Dweller combines dual time
+                functionality with an annual calendar,
+                making it the ideal companion for
+                international travelers.
+
+            </p>
+
+            <ul>
+
+                <li>Movement : Calibre 9002</li>
+
+                <li>Power Reserve : 72 Hours</li>
+
+                <li>Case : 42 mm</li>
+
+                <li>Water Resistance : 100 m</li>
+
+            </ul>
+
+           
+
+            <button class="add-cart-btn" data-id="skydweller">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- SEA DWELLER -->
+
+        <div class="product-card glass hover-card reveal"
+            data-product="seadweller">
+
+            <button class="wishlist-btn" data-id="seadweller">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <h3>Sea-Dweller</h3>
+
+        </div>
+
+        <div class="product-details"
+            id="seadweller">
+
+            <img src="hero3.png"
+                class="product-img">
+
+            <p>
+
+                Engineered for professional divers,
+                the Sea-Dweller withstands extreme
+                underwater conditions while
+                maintaining exceptional precision.
+
+            </p>
+
+            <ul>
+
+                <li>Movement : Calibre 3235</li>
+
+                <li>Power Reserve : 70 Hours</li>
+
+                <li>Case : 43 mm</li>
+
+                <li>Water Resistance : 1220 m</li>
+
+            </ul>
+
+            
+
+            <button class="add-cart-btn" data-id="seadweller">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add To Cart
+            </button>
+
+        </div>
+    
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about"
+    class="about-section reveal">
+
+    <h2 class="section-title"
+        data-aos="fade-up">
+
+        About Us
+
+    </h2>
+
+    <p>
+
+        Venturo Chronométrie is driven by a singular
+        mission—to craft luxury timepieces that transcend
+        generations. Every watch is designed with precision,
+        elegance and durability, blending timeless artistry
+        with modern engineering.
+
+        Our commitment to excellence ensures every creation
+        reflects the heritage of fine Swiss-inspired
+        horology while delivering exceptional performance
+        for today's collectors and enthusiasts.
+
+    </p>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact"
+    class="contact-section reveal">
+
+    <h2 class="section-title">
+
+        Contact
+
+    </h2>
+
+    <p>
+
+        <i class="fa-solid fa-envelope"></i>
+
+        support@venturo.com
+
+    </p>
+
+</section>
+
+<button id="backToTop" aria-label="Back To Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ================= CART DRAWER ================= -->
+
+<div id="cartDrawer" class="cart-drawer">
+
+    <div class="cart-header">
+
+        <h2>Shopping Cart</h2>
+
+        <button id="closeCart">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <div id="cartItems">
+
+    </div>
+
+    <div class="cart-footer">
+
+        <h3>
+
+            Total :
+            ₹<span id="cartTotal">0</span>
+
+        </h3>
+
+        <button id="checkoutBtn">
+
+            Checkout
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="fade-up">
+
+    <p>
+
+        © 2026 Venturo Chronométrie.
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<!-- ================= LIBRARIES ================= -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- ================= JS FILES ================= -->
+
+<script src="main.js"></script>
+<script src="search.js"></script>
+<script src="cart.js"></script>
+<script src="wishlist.js"></script>
+
+
+
+<script>
+AOS.init({
+    duration:1000,
+    once:true
+});
+</script>
+
+</body>
+
+</html>

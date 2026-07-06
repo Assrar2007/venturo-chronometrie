@@ -1,0 +1,250 @@
+/* ===================================================
+   RESPONSIVE.CSS
+   Venturo Chronométrie
+=================================================== */
+
+/* ---------- Large Desktop ---------- */
+@media (min-width:1440px){
+  .hero-text h1{font-size:72px;}
+  .hero-text p{font-size:20px;}
+  .products-section,.about-section,.contact-section{padding:120px 10%;}
+}
+
+/* ---------- Laptop ---------- */
+@media (max-width:1200px){
+  .navbar{padding:18px 40px;}
+  .hero-text h1{font-size:54px;}
+  .hero-text{max-width:500px;}
+  .product-grid{grid-template-columns:repeat(2,minmax(280px,1fr));}
+}
+
+/* ---------- Small Laptop ---------- */
+@media (max-width:992px){
+  .navbar{padding:18px 30px;}
+  .logo{font-size:20px;}
+  .nav-links{gap:18px;}
+  .hero-text{left:6%;bottom:14%;}
+  .hero-text h1{font-size:46px;}
+  .hero-text p{font-size:17px;}
+  .section-title{font-size:34px;}
+  .products-section,
+  .about-section,
+  .contact-section{
+    padding:90px 6%;
+  }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+    padding:18px 20px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:14px;
+  }
+
+  .hero{
+    height:90vh;
+  }
+
+  .slide{
+    height:90vh;
+  }
+
+  .hero-text{
+    left:30px;
+    right:30px;
+    max-width:100%;
+    bottom:12%;
+  }
+
+  .hero-text h1{
+    font-size:38px;
+  }
+
+  .hero-text p{
+    font-size:16px;
+  }
+
+  .cta{
+    padding:12px 26px;
+  }
+
+  .slide-indicator{
+    display:none;
+  }
+
+  .video-section{
+    height:70vh;
+  }
+
+  .product-grid{
+    grid-template-columns:1fr;
+  }
+
+  .product-card,
+  .product-details{
+    width:100%;
+  }
+
+  .about-section p{
+    width:100%;
+    font-size:16px;
+  }
+
+  .section-title{
+    font-size:30px;
+  }
+
+}
+
+/* ---------- Large Mobile ---------- */
+@media (max-width:576px){
+
+  .navbar{
+    padding:15px;
+  }
+
+  .logo{
+    font-size:18px;
+    text-align:center;
+  }
+
+  .nav-links{
+    gap:10px;
+  }
+
+  .nav-links a{
+    font-size:14px;
+  }
+
+  .shop-btn{
+    padding:8px 16px;
+  }
+
+  .hero{
+    height:80vh;
+  }
+
+  .slide{
+    height:80vh;
+  }
+
+  .hero-text{
+    left:20px;
+    right:20px;
+    bottom:10%;
+  }
+
+  .hero-text h1{
+    font-size:30px;
+    line-height:1.2;
+  }
+
+  .hero-text p{
+    font-size:15px;
+  }
+
+  .products-section,
+  .about-section,
+  .contact-section{
+    padding:70px 20px;
+  }
+
+  .section-title{
+    font-size:26px;
+  }
+
+  .product-card{
+    padding:24px;
+  }
+
+  .product-details{
+    padding:24px;
+  }
+
+  .video-section{
+    height:55vh;
+  }
+
+  footer{
+    font-size:13px;
+    padding:22px;
+  }
+
+}
+
+/* ---------- Small Mobile ---------- */
+@media (max-width:400px){
+
+  .hero-text h1{
+    font-size:26px;
+  }
+
+  .hero-text p{
+    font-size:14px;
+  }
+
+  .cta{
+    width:100%;
+    justify-content:center;
+  }
+
+  .nav-links{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .shop-btn{
+    width:100%;
+    text-align:center;
+  }
+
+}
+
+/* ---------- Future Components ---------- */
+
+img{
+  max-width:100%;
+  height:auto;
+}
+
+table{
+  width:100%;
+  overflow-x:auto;
+  display:block;
+}
+
+iframe{
+  max-width:100%;
+}
+
+.newsletter{
+  flex-wrap:wrap;
+}
+
+.newsletter input{
+  width:100%;
+}
+
+.footer-links,
+.social{
+  flex-wrap:wrap;
+}
+
+.glass,
+.card,
+.product-card,
+.product-details{
+  width:100%;
+}
+
+html{
+  -webkit-text-size-adjust:100%;
+}
